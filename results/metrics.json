@@ -1,0 +1,109 @@
+{
+  "n_rows": 7043,
+  "churn_rate": 0.2653698707936959,
+  "cv_results": [
+    {
+      "model": "Gradient boosting",
+      "cv_roc_auc": 0.849,
+      "cv_recall": 0.52,
+      "cv_precision": 0.668,
+      "cv_f1": 0.584,
+      "cv_accuracy": 0.804
+    },
+    {
+      "model": "Logistic regression",
+      "cv_roc_auc": 0.846,
+      "cv_recall": 0.544,
+      "cv_precision": 0.653,
+      "cv_f1": 0.593,
+      "cv_accuracy": 0.802
+    },
+    {
+      "model": "Logistic regression (balanced)",
+      "cv_roc_auc": 0.846,
+      "cv_recall": 0.801,
+      "cv_precision": 0.517,
+      "cv_f1": 0.628,
+      "cv_accuracy": 0.749
+    },
+    {
+      "model": "Random forest",
+      "cv_roc_auc": 0.845,
+      "cv_recall": 0.504,
+      "cv_precision": 0.673,
+      "cv_f1": 0.576,
+      "cv_accuracy": 0.803
+    },
+    {
+      "model": "KNN (k=25)",
+      "cv_roc_auc": 0.831,
+      "cv_recall": 0.583,
+      "cv_precision": 0.608,
+      "cv_f1": 0.595,
+      "cv_accuracy": 0.79
+    },
+    {
+      "model": "Decision tree (depth 5)",
+      "cv_roc_auc": 0.829,
+      "cv_recall": 0.513,
+      "cv_precision": 0.634,
+      "cv_f1": 0.565,
+      "cv_accuracy": 0.791
+    },
+    {
+      "model": "Naive Bayes",
+      "cv_roc_auc": 0.822,
+      "cv_recall": 0.847,
+      "cv_precision": 0.459,
+      "cv_f1": 0.595,
+      "cv_accuracy": 0.695
+    },
+    {
+      "model": "SVM (RBF)",
+      "cv_roc_auc": 0.798,
+      "cv_recall": 0.498,
+      "cv_precision": 0.672,
+      "cv_f1": 0.572,
+      "cv_accuracy": 0.802
+    },
+    {
+      "model": "Baseline (majority)",
+      "cv_roc_auc": 0.5,
+      "cv_recall": 0.0,
+      "cv_precision": 0.0,
+      "cv_f1": 0.0,
+      "cv_accuracy": 0.735
+    }
+  ],
+  "test_results": [
+    {
+      "model": "Logistic regression (balanced)",
+      "test_roc_auc": 0.842,
+      "test_recall": 0.783,
+      "test_precision": 0.505,
+      "test_f1": 0.614,
+      "test_accuracy": 0.739
+    },
+    {
+      "model": "Gradient boosting",
+      "test_roc_auc": 0.846,
+      "test_recall": 0.524,
+      "test_precision": 0.674,
+      "test_f1": 0.589,
+      "test_accuracy": 0.806
+    }
+  ],
+  "threshold": {
+    "threshold": 0.504,
+    "test_recall": 0.781,
+    "test_precision": 0.509,
+    "share_contacted": 0.407
+  },
+  "top_features": {
+    "Contract": 0.1006,
+    "tenure": 0.0493,
+    "InternetService": 0.0119,
+    "MonthlyCharges": 0.0078,
+    "TotalCharges": 0.0063
+  }
+}
